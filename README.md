@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi, I'm Mayank Kumar Verma 👋
 
-<!--
-**mk-132/mk-132** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 Aspiring Data Analyst | Data Science Learner
 
-Here are some ideas to get you started:
+I am passionate about transforming raw data into meaningful insights using data analysis, visualization, and machine learning techniques.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+
+* Python
+* SQL
+* Pandas
+* NumPy
+* Matplotlib
+* Scikit-Learn
+* Tableau
+* Data Cleaning
+* Exploratory Data Analysis (EDA)
+* Machine Learning
+
+## 📂 Featured Projects
+
+### 📈 Sales Analysis Dashboard
+
+* Analyzed sales trends and business performance
+* Built interactive Tableau dashboard
+* Generated actionable business insights
+
+### 👥 Customer Churn Prediction
+
+* Performed data cleaning and feature engineering
+* Built Logistic Regression model
+* Created Tableau dashboard for churn analysis
+
+### 🚆 Railway Delay Analysis (In Progress)
+
+* Multi-file data integration
+* Delay trend analysis
+* Interactive Tableau storytelling dashboard
+
+## 🌱 Currently Learning
+
+* Advanced Machine Learning
+* Feature Engineering
+* Model Optimization
+* End-to-End Data Analytics Projects
+
+## 📫 Connect With Me
+
+* GitHub: https://github.com/mk-132
+
+⭐ Always open to learning, collaboration, and new opportunities in Data Analytics and Data Science.
+
